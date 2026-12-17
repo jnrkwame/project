@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script>
-    tailwind.config = {dark mode: 'class',
+    tailwind.config = { dark mode: 'class',
         theme: {
             extend: {
                 fontFamily: {
@@ -39,11 +39,71 @@
             },
             backgroundSize: {
                 'carbon-pattern': '16px 16px',
-            },
-        },
-    }
+            }
+        }
+    };
 </script>
+
+<style>
+    /*custom subtle motorsport accents & active states*/
+    .carbon-grid {
+        background-color: #0d0d10;
+        background-image: 
+         linear-gradient( to right, rgba (225, 255, 255, 0.03) 1px,
+        transparent 1px),
+        linear-gradient( to bottom, rgba (225, 255, 255, 0.03) 1px,
+        transparent 1px);
+        background-size: 32px 32px;
+    }
+    
+    /* Subtle white tire-track laver acroos the page bacground */
+    .tire-tracks-bg {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.055;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23ffffff' stroke-linecap='round'%3E%3Cpath d='M-40 370 C 80 280, 190 170, 460 -30' stroke-width='2.2'/%3E%3Cpath d='M-24 384 C 96 294, 206 184, 476 -16' stroke-width='2.2'/%3E%3Cpath d='M-32 377 C 88 287, 198 177, 468 -23' stroke-width='1.5' stroke-dasharray='7 6'/%3E%3Cpath d='M60 460 C 170 330, 270 210, 450 90' stroke-width='2'/%3E%3Cpath d='M75 474 C 185 344, 285 224, 465 104' stroke-width='2'/%3E%3Cpath d='M68 467 C 178 337, 278 217, 458 97' stroke-width='1.4' stroke-dasharray='6 7'/%3E%3C/g%3E%3C/svg%3E");
+        background-repeat: repeat;
+    }
+    </style>
 </head>
-<body> 
+
+<body class="bg-asphalt-950 text-zinc-100 font-sans antialiased selection:bg racing-red selection:text-white overflow-x-hidden">
+    <! -- decorative subtle white tire tracks layer -->
+    <div class="tire-tracks-bg" aria hidden="true"></div>
+
+    <! -- top closed-course safety banner -->
+    <div id = "safety-banner" class="relative z-20 bg-zinc-900/95 border-b border-racing-amber/30 text-xs sm:text-sm text-zinc-300 text-zinc-200">
+        </button>
+           </div>
+    </div>
+
+    <!--Sticky Motorsport Header & Navigation-->
+    <header class="sticky top-0 z-40 bg-asphalt-950/95 backdrop-blur-sm border-b border-zinc-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!--brand logo-->
+
+                <div class="flex items-center">
+                    <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-racing-red to-racing-amber flex items-center justify-center shadow-lg shadow-racing-red/20 group-hover:scale-105 transition-transform">
+             
+                            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                 
+                            </svg>
+                
+                        </div>
+               
+                            <div>
+                                 <span> class="font-display font-bold tracking-tight text-lg text-white block leading-none">FULL THROTTLE <span class="text=racing-red">GH</span>
+                                  </span>
+                                <span class="font-mono text-[10]    uppercase tracking-widest text-zinc-400">Straight-Line &amp ; Car Culture</span>
+                                </div>
+                        </div>
+                      </a>
     
 </body>
